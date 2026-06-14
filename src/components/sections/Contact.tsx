@@ -17,24 +17,24 @@ export function Contact() {
         />
 
         <div className="grid gap-6 md:grid-cols-2">
-          <div className="rounded-3xl border border-white/10 bg-white/[0.03] p-8">
-            <h3 className="text-2xl font-bold">Contact Details</h3>
+          <div className="rounded-3xl border border-slate-200 bg-slate-50 p-8 dark:border-white/10 dark:bg-white/[0.03]">
+            <h3 className="text-2xl font-bold text-slate-950 dark:text-white">Contact Details</h3>
 
-            <div className="mt-6 space-y-4 text-sm leading-7 text-white/65">
+            <div className="mt-6 space-y-4 text-sm leading-7 text-slate-600 dark:text-white/65">
               <p>
-                <span className="text-white">Phone:</span> {company.phone}
+                <span className="text-slate-950 dark:text-white">Phone:</span> {company.phone}
               </p>
               <p>
-                <span className="text-white">Email:</span> {company.email}
+                <span className="text-slate-950 dark:text-white">Email:</span> {company.email}
               </p>
               <p>
-                <span className="text-white">Instagram:</span>{" "}
+                <span className="text-slate-950 dark:text-white">Instagram:</span>{" "}
                 {company.instagram}
               </p>
 
               {company.addresses.map((address) => (
                 <p key={address}>
-                  <span className="text-white">Address:</span> {address}
+                  <span className="text-slate-950 dark:text-white">Address:</span> {address}
                 </p>
               ))}
             </div>
@@ -49,10 +49,10 @@ export function Contact() {
             </a>
           </div>
 
-          <div className="rounded-3xl border border-white/10 bg-white/[0.03] p-8">
-            <h3 className="text-2xl font-bold">Need a Quote?</h3>
+          <div className="rounded-3xl border border-slate-200 bg-slate-50 p-8 dark:border-white/10 dark:bg-white/[0.03]">
+            <h3 className="text-2xl font-bold text-slate-950 dark:text-white">Need a Quote?</h3>
 
-            <p className="mt-4 text-sm leading-7 text-white/65">
+            <p className="mt-4 text-sm leading-7 text-slate-600 dark:text-white/65">
               Tell us about your project directly on WhatsApp and we’ll get back
               to you as soon as possible.
             </p>

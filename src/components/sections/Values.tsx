@@ -25,7 +25,7 @@ const differentiators = [
 
 export function Values() {
   return (
-    <section id="values" className="bg-white/[0.03] px-6 py-24">
+    <section id="values" className="bg-slate-100/80 px-6 py-24 dark:bg-white/[0.03]">
       <div className="mx-auto max-w-7xl">
         <SectionHeader
           eyebrow="Why Choose Us"
@@ -37,13 +37,13 @@ export function Values() {
           {differentiators.map((item) => (
             <article
               key={item.title}
-              className="rounded-3xl border border-white/10 bg-black/30 p-8 transition hover:border-[#CBD5E1]/50"
+              className="rounded-3xl border border-slate-200 bg-white p-8 transition hover:border-slate-400 dark:border-white/10 dark:bg-black/30 dark:hover:border-[#CBD5E1]/50"
             >
-              <p className="text-sm font-semibold uppercase tracking-[0.2em] text-[#CBD5E1]">
+              <p className="text-sm font-semibold uppercase tracking-[0.2em] text-slate-700 dark:text-[#CBD5E1]">
                 {item.title}
               </p>
 
-              <p className="mt-4 text-sm leading-7 text-white/65">
+              <p className="mt-4 text-sm leading-7 text-slate-600 dark:text-white/65">
                 {item.description}
               </p>
             </article>

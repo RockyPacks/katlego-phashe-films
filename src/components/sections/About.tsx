@@ -1,9 +1,21 @@
 import { SectionHeader } from "@/components/ui/SectionHeader";
 
 const highlights = [
-  "Creative Concepts",
-  "Content Development",
-  "World-Class Execution",
+  {
+    title: "Creative Concepts",
+    description:
+      "Ideas are shaped around the emotional core of each story, giving every production a clear creative direction from the start.",
+  },
+  {
+    title: "Content Development",
+    description:
+      "Concepts are refined into structured visual content that aligns with campaign goals, audience needs and brand identity.",
+  },
+  {
+    title: "World-Class Execution",
+    description:
+      "Production is handled with technical discipline, strong visual standards and a commitment to polished final delivery.",
+  },
 ];
 
 export function About() {
@@ -19,15 +31,15 @@ export function About() {
         <div className="grid gap-6 md:grid-cols-3">
           {highlights.map((item) => (
             <div
-              key={item}
-              className="rounded-3xl border border-white/10 bg-white/[0.03] p-8 transition hover:border-[#CBD5E1]/60"
+              key={item.title}
+              className="rounded-3xl border border-slate-200 bg-slate-50 p-8 transition hover:border-slate-400 dark:border-white/10 dark:bg-white/[0.03] dark:hover:border-[#CBD5E1]/60"
             >
-              <h3 className="text-xl font-bold text-[#CBD5E1]">{item}</h3>
+              <h3 className="text-xl font-bold text-slate-700 dark:text-[#CBD5E1]">
+                {item.title}
+              </h3>
 
-              <p className="mt-4 text-sm leading-7 text-white/60">
-                From planning to execution, the company helps clients
-                communicate their products, services, messages and stories in a
-                powerful and memorable way.
+              <p className="mt-4 text-sm leading-7 text-slate-600 dark:text-white/60">
+                {item.description}
               </p>
             </div>
           ))}

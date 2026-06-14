@@ -11,16 +11,16 @@ export function SectionHeader({
 }: SectionHeaderProps) {
   return (
     <div className="mx-auto mb-12 max-w-3xl text-center">
-      <p className="mb-3 text-sm font-semibold uppercase tracking-[0.3em] text-[#CBD5E1]">
+      <p className="mb-3 text-sm font-semibold uppercase tracking-[0.3em] text-slate-500 dark:text-[#CBD5E1]">
         {eyebrow}
       </p>
 
-      <h2 className="text-3xl font-bold tracking-tight md:text-5xl">
+      <h2 className="text-3xl font-bold tracking-tight text-slate-950 dark:text-white md:text-5xl">
         {title}
       </h2>
 
       {description ? (
-        <p className="mt-4 text-base leading-7 text-white/65 md:text-lg">
+        <p className="mt-4 text-base leading-7 text-slate-600 dark:text-white/65 md:text-lg">
           {description}
         </p>
       ) : null}

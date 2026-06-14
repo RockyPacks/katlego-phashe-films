@@ -13,7 +13,7 @@ export default function Home() {
     <>
       <Navbar />
 
-      <main className="bg-black text-white">
+      <main className="bg-slate-50 text-slate-950 transition-colors dark:bg-black dark:text-white">
         <Hero />
         <About />
         <Services />
